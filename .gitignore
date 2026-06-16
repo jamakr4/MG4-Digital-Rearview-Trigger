@@ -1,0 +1,18 @@
+# macOS
+.DS_Store
+
+# Local machine / Android Studio
+local.properties
+.gradle/
+.idea/
+*.iml
+
+# Build outputs
+build/
+app/build/
+
+# Signing / generated artifacts
+*.apk
+*.ap_
+*.aab
+*.idsig
