@@ -31,7 +31,7 @@ if [[ -z "${APKSIGNER}" ]]; then
 fi
 
 UNSIGNED_APK="app/build/outputs/apk/release/app-release-unsigned.apk"
-SIGNED_APK="app/build/outputs/apk/release/MG4-Dashcam-Trigger-release.apk"
+SIGNED_APK="app/build/outputs/apk/release/MG4-Digital-Rearview-Trigger-release.apk"
 
 ./gradlew --no-daemon clean assembleRelease
 
